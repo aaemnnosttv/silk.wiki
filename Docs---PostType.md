@@ -13,7 +13,7 @@ Create a new `PostType` instance for an existing post type.
 **Return** `PostType`
 
 ```php
-PostType::load('post');
+$type = PostType::load('post');
 ```
 
 --
@@ -23,7 +23,7 @@ PostType::load('post');
 Possibly the most common method to start with.  If the post type exists it returns a new `PostType` instance, otherwise it returns a new `PostTypeBuilder` instance for building up a new post type to register.
 
 ```php
-PostType::make('some-post-type');
+$type = PostType::make('some-post-type');
 ```
 
 --
