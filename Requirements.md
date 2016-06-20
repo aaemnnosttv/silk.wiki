@@ -7,4 +7,4 @@ Silk is also tested for compatibility with HHVM.
 
 ## WordPress (current version)
 
-Silk is developed and constantly tested against the current stable version of WordPress.  It may or may not work with older versions, but due to WordPress' commitment to backwards compatibility, there's a very good chance that it will work with older versions as well (within reason).
+Silk is developed with and constantly tested against the current stable version of WordPress.  It may or may not work with older versions, but due to the WordPress organization's commitment to backwards compatibility, there's a very good chance that it will work with older versions as well (within reason).
